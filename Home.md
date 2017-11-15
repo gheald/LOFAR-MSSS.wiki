@@ -59,4 +59,4 @@ These fields were not processed further and excluded from the final mosaicing.
 not provide correct flux densities of sources because the derived solutions 
 transferred from the calibrator to the source are not valid, unless the source and the ...
 * _Initial mosaicing_. Bootstrap (to be fully described and characterised in \S\,\ref{section:fluxscale}), astrometry, SWARP step (steps 5-7)
-* _Final mask and imaging_. (Steps 8-9). 
+* _Final mask and imaging_. (Steps 8-9). [...] To be continued
